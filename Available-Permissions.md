@@ -1,3 +1,7 @@
+## Commons - Available Permissions
+
+All of these permissions are taken directly from the plugin.yml file of Commons, though I've wrote comments throughout the document to explain what each permission does. Throughout the rest of the wiki, and resource pages, this will be referenced to finding all the nodes required to set in your permissions group(s).
+
         commons.*:
           description: Gives all permission nodes within Commons!
           children:
